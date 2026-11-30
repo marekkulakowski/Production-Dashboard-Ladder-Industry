@@ -1,0 +1,8 @@
+Material_Code;Material_Name;Base_Unit;Weight_Per_Meter_kg;Weight_Per_Piece_kg
+RP_ALU_55x20x1,3x1650;Aluminium Profile 55x20x1,3mm L=1650mm;pcs;0.501;0.827
+RP_ALU_55x20x1,3x2190;Aluminium Profile 55x20x1,3mm L=2190mm;pcs;0.501;1.097
+RP_ALU_65x20x1,4x2730;Aluminium Profile 65x20x1,4mm L=2730mm;pcs;0.571;1.559
+RP_ALU_65x20x1,4x3270;Aluminium Profile 65x20x1,4mm L=3270mm;pcs;0.571;1.867
+RG_ALU_27x27;Aluminium Rung Profile 27x27x1,3mm;lm;0.361;
+FT_PP_BL_55x20;Polipropylen Black Feet 55x20;pcs;;0.06
+FT_PP_BL_65x20;Polipropylen Black Feet 65x20;pcs;;0.07
