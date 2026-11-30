@@ -1,0 +1,108 @@
+<mxfile host="Electron">
+  <diagram name="Strona-1" id="F9w4rP3vMnR0qEtbi7LA">
+    <mxGraphModel dx="959" dy="405" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="gNE9xFcrAXZp9ZOYC19X-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;dashed=1;dashPattern=8 8;" value="" vertex="1">
+          <mxGeometry height="220" width="130" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="gNE9xFcrAXZp9ZOYC19X-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 9px;&quot; face=&quot;monospace&quot;&gt;ERP&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot; face=&quot;monospace&quot;&gt;Enova365&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="85" x="40" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="gNE9xFcrAXZp9ZOYC19X-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 9px;&quot; face=&quot;monospace&quot;&gt;MES&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot; face=&quot;monospace&quot;&gt;Aveva&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="85" x="40" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="gNE9xFcrAXZp9ZOYC19X-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font face=&quot;monospace&quot; style=&quot;font-size: 8px;&quot;&gt;Source Systems&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="85" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="gNE9xFcrAXZp9ZOYC19X-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;dashed=1;dashPattern=8 8;" value="" vertex="1">
+          <mxGeometry height="220" width="125" x="203" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="gNE9xFcrAXZp9ZOYC19X-29" edge="1" parent="1" source="gNE9xFcrAXZp9ZOYC19X-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.013;entryY=0.907;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;exitX=1.004;exitY=0.911;exitDx=0;exitDy=0;entryPerimeter=0;exitPerimeter=0;" target="gNE9xFcrAXZp9ZOYC19X-8">
+          <mxGeometry relative="1" x="0.009" as="geometry" />
+        </mxCell>
+        <mxCell id="gNE9xFcrAXZp9ZOYC19X-30" connectable="0" parent="gNE9xFcrAXZp9ZOYC19X-29" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="&lt;div style=&quot;line-height: 80%;&quot;&gt;&lt;font style=&quot;font-size: 6px; line-height: 80%;&quot; face=&quot;monospace&quot;&gt;Scheduled&amp;nbsp;&lt;/font&gt;&lt;span style=&quot;font-size: 6px; font-family: monospace; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Data Refresh&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.9468" y="-1" as="geometry">
+            <mxPoint x="164" y="6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gNE9xFcrAXZp9ZOYC19X-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;monospace&quot; style=&quot;font-size: 9px;&quot;&gt;SharePoint Online&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="85" x="223" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="gNE9xFcrAXZp9ZOYC19X-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font face=&quot;monospace&quot; style=&quot;font-size: 8px;&quot;&gt;Cloud environment&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="85" x="223" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="gNE9xFcrAXZp9ZOYC19X-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;dashed=1;dashPattern=8 8;" value="" vertex="1">
+          <mxGeometry height="220" width="105" x="705" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="gNE9xFcrAXZp9ZOYC19X-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font face=&quot;monospace&quot; style=&quot;font-size: 8px;&quot;&gt;Power BI Service&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="85" x="705" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="gNE9xFcrAXZp9ZOYC19X-10" edge="1" parent="1" style="edgeStyle=elbowEdgeStyle;fontSize=8;html=1;endFill=1;startFill=0;endSize=6;startSize=6;endArrow=classic;startArrow=none;rounded=0;defaultLabelBackgroundColor=page;elbow=vertical;fontFamily=monospace;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="gNE9xFcrAXZp9ZOYC19X-5" value="">
+          <mxGeometry relative="1" width="160" x="0.157" as="geometry">
+            <mxPoint x="150" y="129.5" as="sourcePoint" />
+            <mxPoint x="213" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gNE9xFcrAXZp9ZOYC19X-11" connectable="0" parent="gNE9xFcrAXZp9ZOYC19X-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontFamily=monospace;fontSize=8;defaultLabelBackgroundColor=page;" value="&lt;font style=&quot;font-size: 6px;&quot;&gt;Source files&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.4876" y="-2" as="geometry">
+            <mxPoint x="-14" y="8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gNE9xFcrAXZp9ZOYC19X-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;dashed=1;dashPattern=8 8;" value="" vertex="1">
+          <mxGeometry height="190" width="290" x="380" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="gNE9xFcrAXZp9ZOYC19X-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font face=&quot;monospace&quot; style=&quot;font-size: 8px;&quot;&gt;Power BI Desktop&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="85" x="379.5" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="gNE9xFcrAXZp9ZOYC19X-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;monospace&quot; style=&quot;font-size: 9px;&quot;&gt;Power Query&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="70.5" x="394" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="gNE9xFcrAXZp9ZOYC19X-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;monospace&quot; style=&quot;font-size: 9px;&quot;&gt;Data Model&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="70.5" x="489.5" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="gNE9xFcrAXZp9ZOYC19X-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;monospace&quot; style=&quot;font-size: 9px;&quot;&gt;DAX Measures&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="70.5" x="585.5" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="gNE9xFcrAXZp9ZOYC19X-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;monospace&quot; style=&quot;font-size: 9px;&quot;&gt;Published&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;monospace&quot; style=&quot;font-size: 9px;&quot;&gt;Report&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="79.5" x="720" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="gNE9xFcrAXZp9ZOYC19X-25" edge="1" parent="1" style="edgeStyle=elbowEdgeStyle;fontSize=8;html=1;endFill=0;startFill=0;endSize=6;startSize=6;dashed=1;endArrow=openThin;startArrow=none;rounded=0;defaultLabelBackgroundColor=page;elbow=vertical;fontFamily=monospace;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="gNE9xFcrAXZp9ZOYC19X-18" value="">
+          <mxGeometry relative="1" width="160" x="-0.0071" as="geometry">
+            <mxPoint x="464.5" y="129.5" as="sourcePoint" />
+            <mxPoint x="534.5" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gNE9xFcrAXZp9ZOYC19X-27" edge="1" parent="1" style="edgeStyle=elbowEdgeStyle;fontSize=8;html=1;endFill=0;startFill=0;endSize=6;startSize=6;dashed=1;endArrow=openThin;startArrow=none;rounded=0;defaultLabelBackgroundColor=page;elbow=vertical;fontFamily=monospace;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="gNE9xFcrAXZp9ZOYC19X-19" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="560" y="129.5" as="sourcePoint" />
+            <mxPoint x="585" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gNE9xFcrAXZp9ZOYC19X-31" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="gNE9xFcrAXZp9ZOYC19X-8">
+          <mxGeometry relative="1" x="0.2958" as="geometry">
+            <mxPoint x="670" y="129.5" as="sourcePoint" />
+            <mxPoint x="715" y="129.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gNE9xFcrAXZp9ZOYC19X-32" connectable="0" parent="gNE9xFcrAXZp9ZOYC19X-31" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="&lt;div style=&quot;line-height: 80%;&quot;&gt;&lt;div&gt;&lt;font face=&quot;monospace&quot;&gt;&lt;span style=&quot;font-size: 6px; line-height: 80%;&quot;&gt;Publish&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;monospace&quot;&gt;&lt;span style=&quot;font-size: 6px; line-height: 80%;&quot;&gt;Report&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.493" y="-1" as="geometry">
+            <mxPoint x="7" y="12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gNE9xFcrAXZp9ZOYC19X-33" edge="1" parent="1" source="gNE9xFcrAXZp9ZOYC19X-5" style="edgeStyle=elbowEdgeStyle;fontSize=8;html=1;endFill=1;startFill=0;endSize=6;startSize=6;endArrow=classic;startArrow=none;rounded=0;defaultLabelBackgroundColor=page;elbow=vertical;fontFamily=monospace;entryX=0.001;entryY=0.582;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="gNE9xFcrAXZp9ZOYC19X-14" value="">
+          <mxGeometry relative="1" width="160" x="0.4777" as="geometry">
+            <mxPoint x="334" y="129.5" as="sourcePoint" />
+            <mxPoint x="394" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gNE9xFcrAXZp9ZOYC19X-34" connectable="0" parent="gNE9xFcrAXZp9ZOYC19X-33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontFamily=monospace;fontSize=8;defaultLabelBackgroundColor=page;" value="&lt;font style=&quot;font-size: 6px;&quot;&gt;Source files&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.8999" y="-2" as="geometry">
+            <mxPoint x="-26" y="8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
