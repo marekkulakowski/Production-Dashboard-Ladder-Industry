@@ -25,6 +25,10 @@ To correct errors and ensure consistency, the data was modified in Power Query.
 
 <img width="1274" height="833" alt="image" src="https://github.com/user-attachments/assets/3ac48f6f-67ea-4d95-8bcc-584fc32b924e" />
 
+Tables linked by relationships according to the star schema principle
+
+<img width="1294" height="735" alt="image" src="https://github.com/user-attachments/assets/da0a4317-7571-4bef-8891-f7528e48b44c" />
+
 ## Power BI
 The dashboard contains four sheets with visualizations and one with recommendations.
 
