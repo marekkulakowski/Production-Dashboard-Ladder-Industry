@@ -1,0 +1,49 @@
+You are a developer, and your task is to write a script that will generate synthetic production reports.
+Prepare a script using pandas that adds records to a tables located in the files: production_report.csv, scrap_report.csv and downtime_events.csv
+production_report.csv contains columns: Production_Report_ID;Report_Date;Shift;Operator_Name;Product_Code;Qty_Good;Qty_Rejected;Defect_Foot_Fitting;Defect_Hole_Misalignment;Defect_Scratches;Defect_Swaging;Defect_Other;factor
+scrap_report.csv contains columns: Scrap_ID;Production_Report_ID;Material_Code;Qty_kg
+downtime_events.csv contains columns: Downtime_ID;Production_Report_ID;Downtime_Start;Downtime_End;Downtime_Reason
+1. Add records to production_report.csv according to the following rules:
+Start by filling in a row in the table production_report. The dates in the file should be generated according to the Polish calendar for the year 2026, based on a two-shift system (6:00–14:00 and 14:00–22:00), Monday through Friday, excluding public holidays (use holidays python mudule).One record represents one production shift. Enter Production_Report_ID as follows: PR_year_monthnumber_day_shiftnumber. Start from 02.01.2026 first shift. Enter Report Date. Enter current shift. Enter Operator_Name (choose one by one from among:Jan Nowak, Anna Kwiatkowska, Robert Kowalski, Piotr Lewandowski).
+Next, randomly select a Product_Code from the 4 codes available in the standardtime table. Place this code in the Product_Code column. Next, randomly determine the number of production shifts for which production of that product is to be scheduled (minimum 2 shifts, maximum 6 shifts). 
+You will randomly select subsequent codes (excluding the last one) once you have completed the number of rows (shifts) that you previously planned for particluar Product_Code.
+Qty_Good - First calculate estimated Qty_Good based on standardtime table. Determine the available time by taking 450 minutes (one shift minus 30 minutes break) and subtract 30 minutes if the record being filled out involves new product codes in realtion to previous one (retooling/changeover). Divide this result by the `est_prod_time_min` value from the `standardtime` table for the selected Product_Code. Multiply the resulting value by a performance factor, which you should randomly select from a range of 0.60 to 1.10 (Record the value of this factor in a factor column at the end).Enter this quantity into Qty_Good
+Qty_Rejected - randomly select a value from the range 0.01 to 0.07 and multiply it by Qty_Good (record this in column Qty_Rejected). Values in Defect_Foot_Fitting;Defect_Hole_Misalignment;Defect_Scratches;Defect_Swaging;Defect_Other - fill in randomly such that the sum of the values ​​in these columns falls within the range <Qty_Rejected, Qty_Rejected+3>. Ensure that the values ​​in Defect_Foot_Fitting and Defect_Swaging appear 2 times more frequently or are 2 times larger than those in the other defect columns (for instance, by assigning them a higher weight during the random selection process). Generate subsequent production reports using the same method for following workdays and shifts to the end of the year.
+
+standardtime table
+Product_Code;est_prod_time_min
+LL-6;1.2
+LL-8;1.5
+LL-10;1.8
+LL-12;2.1
+
+2. Add records to scrap_report.csv according to the following rules:
+The production_report table is related to the scrap_report table through a relationship based on the Production_Report_ID column. For each record in the production_report table, there are 3 corresponding records in the scrap_report table. Create a Scrap_ID as follows: SC_year_monthnumber_day_shiftnumber_sequencenumber (sequencenumber takes values from 1 to 3). Copy the production_report_ID from the production_report table. Take a Product_Code from production_report and and compare it to the BOM table. There are 3 Material_Codes for each Product_Code. Enter the first one and calculate Qty_kg as follows: Randomly selected a factor between 0 and 0.03 (selected at random each time). If Product_Code = RG_ALU_27x27 then add 0.04 to this factor. Qty_kg = (Qty_Good * kg_per_pt * factor)+(Qty_Rejected*kg_per_pt). Do it for the second and third Product_Code. Continue until all records in production_report have been used.
+
+BOM table
+Product_Code;Material_Code;kg_per_pt
+LL-6;RP_ALU_55x20x1,3x1650;1.654
+LL-6;RG_ALU_27x27;0.866
+LL-6;FT_PP_BL_55x20;0.24
+LL-8;RP_ALU_55x20x1,3x2190;2.194
+LL-8;RG_ALU_27x27;1.155
+LL-8;FT_PP_BL_55x20;0.24
+LL-10;RP_ALU_65x20x1,4x2730;3.118
+LL-10;RG_ALU_27x27;1.444
+LL-10;FT_PP_BL_65x20;0.28
+LL-12;RP_ALU_65x20x1,4x3270;3.734
+LL-12;RG_ALU_27x27;1.733
+LL-12;FT_PP_BL_65x20;0.28
+
+3. Add records to downtime_events.csv according to the following rules:
+The production_report table is related to the downtime_events table through a relationship based on the Production_Report_ID column.For each record in the production_report table, there are 0 to 4 corresponding records in the downtime_events table (Not every record in production_report must have a corresponding record in downtime_events table). Create a Downtime_ID as follows: DT_year_monthnumber_day_shiftnumber_sequencenumber (sequencenumber takes values from 1 to 4). Copy the production_report_ID from the production_report table.
+If the production_report is the first in a sequence to have a Product_Code different from the previous one, this means that a changeover must be performed. Add such an event with Downtime_Start (time) at the beginning of the shift and with Downtime_End (time) after 20 to 40 minutes (select a random value). Select a Downtime_Reason="Changeover".
+If the factor from production_report is in the range 0,6 to 0,75 create a downtime_event with Downtime_Reason="Machine Failure". Randomly select the duration of the outage from a range of 30 to 120 minutes and, accordingly, fill in Downtime_Start and Downtime_End at a random point during the production shift.
+If the factor from production_report is in the range 0,6 to 0,85 create a two downtime_event's with Downtime_Reason randomly selected from range in ("Material Shortage", "Material Jam", "Tooling Adjustment", "Quality Issue"). Randomly select the duration of the outage from a range of 10 to 40 minutes and, accordingly, fill in Downtime_Start and Downtime_End at a random point during the production shift.
+If the factor from production_report is in the range 0,85 to 0,95 create a one downtime_event with Downtime_Reason randomly selected from range in ("Material Shortage", "Material Jam", "Tooling Adjustment", "Quality Issue"). Randomly select the duration of the outage from a range of 10 to 40 minutes and, accordingly, fill in Downtime_Start and Downtime_End at a random point during the production shift.
+If the factor from production_report is in the range 0,95 to 1,10 don't create any downtime_event's (unless it is a changeover in accordance with the previous logic)
+The time periods of individual downtime_events must not overlap.
+Continue until all records in production_report have been used.
+
+4. Delete factor column from production_report table
+
